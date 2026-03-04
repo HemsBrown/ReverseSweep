@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="Nav_styles.css">
+    <link rel="stylesheet" href="pages_styles.css">
+    <link rel="stylesheet" href="scroll_manual.css">
+    <link rel="stylesheet" href="scroll_auto.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web&App Builder - We build web and mobile applications</title>
+</head>
+<body>
+    <!-- Navigation Section-->
+     <nav class="Navigation">
+    <div class="logo-container">
+        <a href="index.html" class="logo-icon">
+            <i class="fa-brands fa-accusoft"></i>
+        </a>
+        <div class="logo_text">
+            <a href="index.html">
+                <h1>rev<span class="mirror">e</span>rse</h1>
+                <p>SWEEP</p>
+            </a>
+        </div>
+    </div>
+
+<div class="menu-toggle" id="mobile-menu">
+    <i class="fa-solid fa-bars open-icon"></i>
+    <i class="fa-solid fa-xmark close-icon"></i>
+</div>
+
+    <div class="nav_bar">
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="/aboutus/about.html" class="active">About Us</a></li>
+            <li><a href="/contactus/contact.html" class="active">Contact</a></li>
+        </ul>
+    <nav>
+        <div class="nav_button">
+            <button id="hireBtn" class="hire-us-btn">Hire Us</button>
+        </div>
+    </nav>
+
+    <div id="hirePopup" class="popup-overlay">
+        <div class="popup-content">
+            <button class="close-btn" id="closePopup">&times;</button>
+            
+            <header class="contact-header" style="text-align: center;">
+                <h1 style="font-size: 1.8rem;">Hire Our Team</h1>
+                <p>Tell us about your next big idea.</p>
+            </header>
+
+            <div class="form-card" style="box-shadow: none; padding: 0; margin-top: 20px;">
+                <form>
+                    <div class="input-group">
+                        <input type="text" placeholder="Project Name" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Work Email" required>
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="Briefly describe your needs..." rows="3"></textarea>
+                    </div>
+                    <button type="submit" class="btn-send" style="width: 100%;">Submit Request</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="hire_our-team.js"></script>
+    </div>
+</nav>
+
+     <!-- Small script part -->
+     <script src="script.js"></script>
+
+     <!--- Header Section --->
+     <header class="header_section">
+        <div class="header_contents">
+            <div class="header_brand-statement">
+                <h1>We design 
+                    <span id="typewriter"></span>
+                    <span class="cursor">|</span>
+                </h1>
+                <p>Professinal,responsive, and user-friendly website & Application.</p>
+            </div>
+            <div class="header_buttons">
+                <a href="/aboutus/about.html" class="View">About Us</a>
+                <a href="/contactus/contact.html" class="Cont">Contact Us</a>
+            </div>
+        </div>
+        <script src="typewriter.js"></script>
+     </header>
+
+      <!-- Grow Your Business Section -->
+       <div class="grow_business-section">
+        <div class="grow_business-contents">
+            <div class="grow_business-text">
+                <h4>Grow Your Business</h4>
+                <p>You Deserve a Website that can do it all.</p>
+            </div>
+            <div class="slider-wrapper">
+                <div class="slider" id="autoSlider">
+                    <div class="slide-item">
+                        <img class="slide_image" src="/images/templates/Adventure.jpg" alt="">
+                    </div>
+                    <div class="slide-item">
+                        <img class="slide_image" src="/images/templates/Business.jpg" alt="">
+                    </div>
+                    <div class="slide-item">
+                        <img class="slide_image" src="/images/templates/Designer.jpg" alt="">
+                    </div>
+                    <div class="slide-item">
+                        <img class="slide_image" src="/images/templates/Gym.jpg" alt="">
+                    </div>
+                    <div class="slide-item">
+                        <img class="slide_image" src="/images/templates/Portifolio.jpg" alt="">
+                    </div>
+                    <div class="slide-item">
+                        <img class="slide_image" src="/images/templates/Shopping.jpg" alt="">
+                    </div>
+                    <div class="slide-item">
+                        <img class="slide_image" src="/images/templates/Talents.jpg" alt="">
+                    </div>
+                </div>
+                <div class="dots-container">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+            </div>
+        </div>
+         <script src="scroll.js"></script>
+       </div>
+      
+
+
+       
+       <!-- Mobile App Section -->
+       <div class="mobile_app-section">
+        <div class="mobile_app-contents">
+            <div class="mobile_app-text">
+                <h4>Empower Your Brand with a High Performance Mobile App</h4>
+            </div>
+            <div class="slider-container-manual">
+                <div class="slider_manual" id="manualSlider">
+                    <div class="slide-item_manual">
+                        <img class="slide_image" src="/images/app design/Flights.jpg" alt="">
+                    </div>
+                    <div class="slide-item_manual">
+                        <img class="slide_image" src="/images/app design/Pizza.jpg" alt="">
+                    </div>
+                    <div class="slide-item_manual">
+                        <img class="slide_image" src="/images/app design/Restaurant.jpg" alt="">
+                    </div>
+                    <div class="slide-item_manual">
+                        <img class="slide_image" src="/images/app design/Streetbugger.jpg" alt="">
+                    </div>
+                    <div class="slide-item_manual">
+                        <img class="slide_image" src="/images/app design/Tour.jpg" alt="">
+                    </div>
+                    <div class="slide-item_manual">
+                        <img class="slide_image" src="/images/app design/Train.jpg" alt="">
+                    </div>
+                    <div class="slide-item_manual">
+                        <img class="slide_image" src="/images/app design/travel.jpg" alt="">
+                    </div>
+                </div>
+
+                <button class="nav-btn prev" onclick="moveSlide(-1)">&#8592;</button>
+                <button class="nav-btn next" onclick="moveSlide(1)">&#8594;</button>
+
+                <div class="dots-container_maual">
+                    <span class="dot_manual active" onclick="currentSlide(0)"></span>
+                    <span class="dot_manual" onclick="currentSlide(1)"></span>
+                    <span class="dot_manual" onclick="currentSlide(2)"></span>
+                    <span class="dot_manual" onclick="currentSlide(3)"></span>
+                    <span class="dot_manual" onclick="currentSlide(4)"></span>
+                    <span class="dot_manual" onclick="currentSlide(5)"></span>
+                    <span class="dot_manual" onclick="currentSlide(6)"></span>
+                </div>
+            </div>
+             <script src="scroll_2.js"></script>
+        </div>
+       </div>
+
+
+       <!--Our Services Section -->
+       <div class="services_section">
+        <div class="services_container">
+            <div class="services_contents">
+                <h1>Our Services</h1>
+            </div>
+            <div class="services_cards">
+                <div class="card_items">
+                    <i class="fa-solid fa-desktop"></i>
+                    <h2>Website Design</h2>
+                    <p>We turn complex ideas into simple, beautiful, and functional digital products that work seamlessly across all devices</p>
+                </div>
+                <div class="card_items">
+                    <i class="fa-solid fa-gears"></i>
+                    <h2>Web Development</h2>
+                    <p>We turn complex ideas into simple, beautiful, and functional digital products that work seamlessly across all devices</p>
+                </div>
+                <div class="card_items">
+                    <i class="fa-solid fa-palette"></i>
+                    <h2>UI/UX Design</h2>
+                    <p>We turn complex ideas into simple, beautiful, and functional digital products that work seamlessly across all devices</p>
+                </div>
+                <div class="card_items">
+                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                    <h2>Web Maintainance</h2>
+                    <p>We turn complex ideas into simple, beautiful, and functional digital products that work seamlessly across all devices</p>
+                </div>
+            </div>
+            <div class="bar"></div>
+            <div class="why_choose-us">
+                <div class="why_choose-us_container">
+                    <div class="why_choose-us_text">
+                        <h1>Why Choose Us</h1>
+                    </div>
+                    <div class="why_choose-us_contents">
+                        <div class="choose-us_details">
+                            <div class="details_card">
+                                <i class="fa-solid fa-chart-line"></i>
+                            </div>
+                            <div class="detail_text">
+                                <h3>Team work</h3>
+                                <p>Great design doesn't happen in a vacuum.<br>Our team thrives on open communication, shared goals, and mutual support.<br>We combine our individual strengths to navigate challenges, innovate constantly,<br>and deliver exceptional results for every project we touch.</p>
+                            </div>
+                        </div>
+                        <div class="why_choose-us_brand">
+                            <div class="brand_text">
+                                <h1>Why Choose Us</h1>
+                            </div>
+                            <p><i class="fa-regular fa-circle-check"></i>Modern Design</p>
+                            <p><i class="fa-regular fa-circle-check"></i>Responsive Layout</p>
+                            <p><i class="fa-regular fa-circle-check"></i>Fast Delivery</p>
+                            <p><i class="fa-regular fa-circle-check"></i>Affordable Pricing</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="card_animation.js"></script>
+       </div>
+
+     <!-- Footer Section -->
+        <footer class="footer_section">
+            <div class="footer_container">
+                <div class="footer_About-us">
+                    <h2>About Us</h2>
+                    <p>We turn Ideas into reality,<br>with cutting-edge technology and innovative design.</p>
+                </div>
+                <div class="footer_Quick-links">
+                    <h2>Quick Links</h2>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="/aboutus/about.html">About Us</a></li>
+                        <li><a href="/contactus/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer_Contact-Info">
+                    <h2>Contact Info</h2>
+                    <p><a href="/contactus/contact.html">Email</a></p>
+                    <p><a href="/contactus/contact.html">Phone</a></p>
+                    <p><a href="/contactus/contact.html">Address</a></p>
+                </div>
+                <div class="footer_Social-Media">
+                    <h2>Social Media</h2><br>
+                    <a href="/contactus/contact.html"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="/contactus/contact.html"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="/contactus/contact.html"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="/contactus/contact.html"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="bar_footer"></div>
+            <div class="footer_last-part">
+                <div class="footer_Terms-condition">
+                    <a href="#">Terms</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Security Measures</a>
+                    <a href="#">Sitemap</a>
+                </div>
+                <div class="footer_Copyright">
+                    <p>&copy; 2026 Web&App Builder. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+</body>
+</html>

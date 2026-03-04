@@ -1,0 +1,75 @@
+.slider-container-manual {
+    position: relative;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .slider_manual {
+    display: flex;
+    gap: 20px; /* Matching your JS logic */
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding-bottom: 10px;
+    border-radius: 20px;
+  }
+  .slide-item{
+    width: 100%;
+    height: 600px;
+}
+
+  .slider_manual::-webkit-scrollbar { display: none; }
+
+  .slide-item_manual {
+    flex: 0 0 100%; /* Each slide takes full width */
+    scroll-snap-align: start; /* Crucial for the snapping to work */
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    width: 100%;
+    height: 600px;
+  }
+
+  .nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.2);
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    z-index: 10;
+    transition: 0.3s;
+  }
+
+  .prev { left: 10px; }
+  .next { right: 10px; }
+
+  .dots-container_maual {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+    align-items: center;
+  }
+
+  .dot_manual{
+    width: 8px;
+    height: 8px;
+    background: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.4s ease;
+  }
+
+  .dot_manual.active {
+    width: 24px;
+    border-radius: 10px;
+    background: #333;
+  }
